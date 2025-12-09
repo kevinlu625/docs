@@ -1,0 +1,51 @@
+/* Season Sans Font Family */
+
+@font-face {
+  font-family: 'Season Sans';
+  src: url('/fonts/SeasonSans-TRIAL-Medium.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Season Sans';
+  src: url('/fonts/SeasonSans-TRIAL-MediumItalic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Season Sans';
+  src: url('/fonts/SeasonSans-TRIAL-SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Season Sans';
+  src: url('/fonts/SeasonSans-TRIAL-SemiBoldItalic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Season Sans';
+  src: url('/fonts/SeasonSans-TRIAL-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Season Sans';
+  src: url('/fonts/SeasonSans-TRIAL-BoldItalic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+

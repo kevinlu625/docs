@@ -1,68 +1,51 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "theme": "palm",
+  "name": "Orchids",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#FF50F0",
+    "light": "#FF50F0",
+    "dark": "#FF50F0"
   },
   "favicon": "/favicon.svg",
+  "description": "Create fully functional apps and websites without code. Chat with AI to build something beautiful.",
+  "customCss": ["/custom.css"],
+  "font": {
+    "headings": {
+      "family": "Season Sans"
+    },
+    "body": {
+      "family": "Season Sans"
+    }
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
-        "groups": [
-          {
-            "group": "Getting started",
-            "pages": [
-              "index",
-              "quickstart",
-              "development"
-            ]
-          },
-          {
-            "group": "Customization",
-            "pages": [
-              "essentials/settings",
-              "essentials/navigation"
-            ]
-          },
-          {
-            "group": "Writing content",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
-            ]
-          }
+        "tab": "Docs",
+        "pages": [
+          "index",
+          "quickstart",
+          "plans-and-token-usage"
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "Features",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Core Features",
             "pages": [
-              "api-reference/introduction"
-            ]
-          },
-          {
-            "group": "Endpoint examples",
-            "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "features/orchids-agent",
+              "features/record-and-listen",
+              "features/select-to-edit",
+              "features/built-in-web-browser",
+              "features/database",
+              "features/payments-stripe",
+              "features/publishing-projects",
+              "features/project-analytics",
+              "features/github-sync",
+              "features/import",
+              "features/full-ide",
+              "features/checkpointing"
             ]
           }
         ]
@@ -70,15 +53,11 @@
     ],
     "global": {
       "anchors": [
+
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "Community",
+          "href": "https://discord.gg/vb8JSeun4f",
+          "icon": "discord"
         }
       ]
     }
@@ -87,16 +66,20 @@
     "light": "/logo/light.svg",
     "dark": "/logo/dark.svg"
   },
+  "thumbnails": {
+    "light": "/images/hero-light.svg",
+    "dark": "/images/hero-dark.svg"
+  },
   "navbar": {
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "mailto:hello@orchids.app"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
+      "label": "Start a Project",
       "href": "https://dashboard.mintlify.com"
     }
   },
@@ -114,9 +97,9 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "x": "https://x.com/orchidsapp",
+      "discord": "https://discord.gg/vb8JSeun4f",
+      "linkedin": "https://linkedin.com/company/orchids-yc-w25/"
     }
   }
 }
